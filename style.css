@@ -764,7 +764,7 @@ h3 span {
     cursor: pointer;
 }
 
-#inProgress:hover{
+/* #inProgress:hover{
     opacity: 0.5;
     cursor: not-allowed;
 }
@@ -773,7 +773,7 @@ h3 span {
   color: red;
   border-color: red;
   background: rgba(255, 0, 0, 0.08);
-}
+} */
 
 .about,
 .skills,
